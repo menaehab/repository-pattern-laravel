@@ -2,8 +2,18 @@
 
 namespace App\Repositories\Interfaces;
 
+use App\Models\User;
 
-class UserRepository
+
+class UserRepository implements UserInterface
 {
-    // Implementation will go here
+    public function getAllUsers()
+    {
+        return User::all();
+    }
+
+    public function checkUserName($name)
+    {
+        return User::where('name', $name)->first();
+    }
 }
