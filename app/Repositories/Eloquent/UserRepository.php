@@ -1,9 +1,9 @@
 <?php
 
-namespace App\Repositories\Interfaces;
+namespace App\Repositories\Eloquent;
 
 use App\Models\User;
-
+use App\Repositories\Interfaces\UserInterface;
 
 class UserRepository implements UserInterface
 {
